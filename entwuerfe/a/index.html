@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nuno Labs · Kurzfristprognosen für Solarparks</title>
+<meta name="description" content="Ein Sensor Hub am Park sieht jede Wolke, bevor ihr Schatten die Module erreicht. Nuno Labs sagt, was Ihr Solarpark in den nächsten zwei Stunden liefert.">
+<link rel="icon" href="assets/zeichen.svg" type="image/svg+xml">
+<link rel="preload" href="assets/schrift/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/stil.css">
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopfleiste">
+  <a class="marke" href="index.html"><img src="assets/zeichen.svg" alt="" width="28" height="28"><span>Nuno Labs</span></a>
+  <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="menue">Menü</button>
+  <nav id="menue" aria-label="Hauptmenü">
+    <ul>
+      <li><a href="technik.html">Technik</a></li>
+      <li class="hat-unter"><button type="button" aria-expanded="false" aria-controls="unter">Lösungen <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <ul class="unter" id="unter"><li><a href="direktvermarkter.html">Direktvermarkter</a></li><li><a href="anlagenbetreiber.html">Anlagenbetreiber</a></li><li><a href="netzbetreiber.html">Netzbetreiber</a></li><li><a href="batteriespeicher.html">Batteriespeicher Co-Location</a></li><li><a href="batteriespeicher-fca.html">Batteriespeicher FCA</a></li></ul>
+      </li>
+      <li><a href="karriere.html">Join us</a></li>
+      <li><a class="knopf klein" href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="inhalt">
+<div class="klemme">
+<section class="kopf">
+  <div class="himmel" aria-hidden="true">
+    <div class="sonne"><img src="assets/zeichen.svg" alt="" width="520" height="520"></div>
+    <span class="wolke a"></span><span class="wolke b"></span><span class="wolke c"></span>
+  </div>
+  <div class="innen">
+    <h1>Wir sehen, was Ihr Solarpark in den nächsten zwei Stunden liefert.</h1>
+    <p class="gross">Ein Sensor Hub am Park sieht jede Wolke, bevor ihr Schatten die Module erreicht.</p>
+    <div class="knoepfe">
+      <a class="knopf" href="technik.html">So funktioniert es <svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+      <a class="knopf hell" href="kontakt.html">Kontakt aufnehmen</a>
+    </div>
+    <figure class="lichtbild kopf-bild"><img src="assets/bilder/park-landschaft.jpg" alt="Solarpark in grüner Landschaft, über den Wolkenschatten ziehen" width="1600" height="1066" fetchpriority="high"><span class="schatten" aria-hidden="true"></span><span class="schatten zwei" aria-hidden="true"></span></figure>
+  </div>
+</section>
+</div>
+
+<section class="kunden" aria-label="Kunden">
+  <div class="innen">
+    <p>Nuno liefert bereits Daten an 15 Direktvermarkter.</p>
+    <ul><li><img src="assets/logos/Entrix.svg" alt="Entrix" height="30" loading="lazy"></li><li><img src="assets/logos/Sunnic.svg" alt="Sunnic" height="30" loading="lazy"></li><li><img src="assets/logos/SEtrade_weiss.png" alt="SEtrade" height="30" loading="lazy"></li><li><img src="assets/logos/MVV.svg" alt="MVV" height="30" loading="lazy"></li><li><img src="assets/logos/Trianel.svg" alt="Trianel" height="30" loading="lazy"></li><li><img src="assets/logos/SWM.svg" alt="SWM" height="30" loading="lazy"></li><li><img src="assets/logos/Enertrag_weiss.svg" alt="Enertrag" height="30" loading="lazy"></li></ul>
+  </div>
+</section>
+
+<section class="abschnitt" data-vergleich aria-labelledby="h-grafik">
+  <div class="innen">
+    <div class="grafik-kopf auf">
+      <h2 id="h-grafik">Wo eine herkömmliche Prognose glättet, folgt Nuno den Wolken.</h2>
+      <div class="legende" role="group" aria-label="Kurven ein- und ausblenden">
+        <button type="button" class="mess" data-reihe="mess" aria-pressed="true"><i></i>Gemessen</button>
+        <button type="button" class="konv" data-reihe="konv" aria-pressed="true"><i></i>Herkömmliche Prognose</button>
+        <button type="button" class="nuno" data-reihe="nuno" aria-pressed="true"><i></i>Nuno</button>
+      </div>
+    </div>
+    <div class="grafik" tabindex="0" role="group" aria-label="Kurvenbild: gemessene Leistung, herkömmliche Prognose und Nuno-Prognose über einen Tag. Mit den Pfeiltasten links und rechts lassen sich die Werte je Viertelstunde ablesen."></div>
+    <p class="ablesung" aria-live="polite"></p>
+    <p class="unterzeile">Echter Tag eines Solarparks, 6. Mai 2026 · Leistung je Viertelstunde in % der Anlagenleistung</p>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="h-hub">
+  <div class="hub">
+    <video muted playsinline preload="none" poster="assets/bilder/sensor-hub-gross.jpg" data-src="assets/bilder/sensor-hub-scroll.mp4" data-art="rollen" width="2880" height="1440" aria-label="Der Nuno Sensor Hub, Kamerafahrt um das Gerät"></video>
+    <div class="hub-text">
+      <h2 id="h-hub" class="auf">Steht am Park und sieht den Himmel von Horizont zu Horizont.</h2>
+      <div class="auf"><ul class="fakten"><li>Netzwerk integriert</li><li>Nur eine Steckdose notwendig</li><li>Installierbar in 30 Minuten</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="h-rechner">
+  <div class="innen">
+    <div class="rechner" data-rechner>
+      <div>
+        <h2 id="h-rechner">1–2 € je MWh weniger Ausgleichs&shy;energie&shy;kosten.</h2>
+        <p class="gross">Was die Prognose an Ihrem Park spart.</p>
+        <p class="annahmen">Annahmen: Direktvermarkter zahlen rund 4 € je MWh Ausgleichsenergie. Solarparks in Deutschland kommen auf etwa 1.000 bis 1.200 Volllaststunden im Jahr. Die Ersparnis wird zwischen Direktvermarkter, Betreiber und Nuno Labs geteilt.</p>
+      </div>
+      <div class="rechner-karte">
+        <output class="ergebnis" data-aus="ersparnis" aria-live="polite">10.000 €</output>
+        <p class="ergebnis-text">Ersparnis im Jahr, weniger Ausgleichsenergie</p>
+        <div class="regler">
+          <div>
+            <label for="r-mw"><span>Größe des Parks</span><output data-aus="mw">10 MW</output></label>
+            <input id="r-mw" name="mw" type="range" min="1" max="100" step="1" value="10">
+          </div>
+          <div>
+            <label for="r-vls"><span>Volllaststunden im Jahr</span><output data-aus="vls">1.000 h</output></label>
+            <input id="r-vls" name="vls" type="range" min="800" max="1300" step="10" value="1000">
+          </div>
+        </div>
+        <div class="wahl" role="group" aria-label="Ersparnis je MWh">
+          <button type="button" data-satz="1" aria-pressed="true">Heute · 1 € je MWh</button>
+          <button type="button" data-satz="2" aria-pressed="false">Ziel · 2 € je MWh</button>
+        </div>
+        <dl class="posten">
+          <div><dt>Erzeugung im Jahr</dt><dd data-aus="mwh">10.000 MWh</dd></div>
+          <div><dt>Ausgleichsenergie ohne Nuno</dt><dd data-aus="ohne">40.000 €</dd><span class="balken" aria-hidden="true"></span></div>
+          <div><dt>Ausgleichsenergie mit Nuno</dt><dd data-aus="mit">30.000 €</dd><span class="balken mit" style="width:75%" aria-hidden="true"></span></div>
+        </dl>
+        <div class="teilung">
+          <div class="streifen" aria-hidden="true"><i></i></div>
+          <p><span>Nuno Labs 30 % · <b data-aus="nuno">3.000 €</b></span><span>Direktvermarkter und Betreiber 70 % · <b data-aus="rest">7.000 €</b></span></p>
+        </div>
+        <a class="knopf" href="kontakt.html">Für Ihren Park rechnen lassen <svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="h-loesungen">
+  <div class="innen loesungen">
+    <div class="links">
+      <h2 id="h-loesungen" class="auf">Wo die nächsten zwei Stunden zählen.</h2>
+      <figure class="lichtbild "><img src="assets/bilder/park-unter-wolken.jpg" alt="Solarmodule unter einem Himmel voller Wolken" width="1600" height="1067" loading="lazy" decoding="async"><span class="schatten" aria-hidden="true"></span><span class="schatten zwei" aria-hidden="true"></span></figure>
+    </div>
+    <ul class="zeilen"><li><a href="direktvermarkter.html"><h3>Direktvermarkter</h3><p>Handeln Sie die Rampe, statt sie als Ausgleichsenergie zu bezahlen.</p><span class="kreis" aria-hidden="true"><svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a></li><li><a href="anlagenbetreiber.html"><h3>Anlagenbetreiber</h3><p>Derselbe Park, besser prognostiziert, besser vermarktet.</p><span class="kreis" aria-hidden="true"><svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a></li><li><a href="netzbetreiber.html"><h3>Netzbetreiber</h3><p>Die Einspeisung der nächsten zwei Stunden, Park für Park.</p><span class="kreis" aria-hidden="true"><svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a></li><li><a href="batteriespeicher.html"><h3>Batteriespeicher Co-Location</h3><p>Co-Location fahren, als wüssten Sie, was die Sonne vorhat.</p><span class="kreis" aria-hidden="true"><svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a></li><li><a href="batteriespeicher-fca.html"><h3>Batteriespeicher FCA</h3><p>Das Leistungsband hängt an der Einstrahlung. Wir sagen sie voraus.</p><span class="kreis" aria-hidden="true"><svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a></li></ul>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="h-karte">
+  <div class="innen karte">
+    <div>
+      <h2 id="h-karte" class="auf">Einige Parks haben schon einen Sensor Hub.</h2>
+      <div class="zahlen">
+        <div class="auf"><h3>In Deutschland</h3><p><span><strong>78</strong> Parks</span><span><strong>1.329</strong> MWp Solar</span></p></div>
+        <div class="at auf"><h3>In Österreich</h3><p><span><strong>6</strong> Parks</span><span><strong>98</strong> MWp Solar</span></p></div>
+      </div>
+    </div>
+    <div class="karte-bild auf"><svg viewBox="0 0 450 545" role="img" aria-label="Karte von Deutschland und Österreich mit den Standorten der Parks, an denen ein Sensor Hub steht"><path class="land at" d="M437.3 430.6L434.4 455.1L413.1 455.2L420.4 468.2L407.9 506.9L400.7 517.0L367.7 518.5L348.6 532.1L317.4 527.5L263.4 511.9L255.0 491.1L217.7 501.5L213.3 512.9L190.4 504.4L171.1 502.7L154.1 491.8L159.8 477.1L158.4 466.5L169.8 463.2L188.9 479.9L194.3 464.0L227.5 466.6L254.5 455.8L272.7 457.7L284.4 469.9L288.0 459.7L282.6 420.7L296.1 413.0L309.5 385.4L337.5 404.7L358.8 380.2L372.0 375.7L401.4 394.0L419.1 390.8L436.5 402.2L433.5 409.8L437.3 430.6Z"/><path class="land" d="M329.3 92.6L338.1 123.1L327.6 139.1L341.3 160.5L350.6 192.6L347.6 213.3L363.1 251.6L346.3 257.9L336.3 251.0L326.8 262.4L299.7 274.0L285.7 289.0L258.3 302.0L264.9 319.9L268.9 345.2L288.1 359.6L309.5 385.4L296.1 413.0L282.6 420.7L288.0 459.7L284.4 469.9L272.7 457.7L254.5 455.8L227.5 466.6L194.3 464.0L188.9 479.9L169.8 463.2L158.4 466.5L117.9 448.1L110.1 461.2L78.0 460.7L82.8 418.0L101.9 376.9L47.5 365.9L29.7 350.2L31.8 323.9L24.3 310.3L28.6 269.8L22.2 206.9L44.9 206.9L54.5 184.3L63.9 129.4L56.8 109.1L64.2 96.4L95.8 93.1L102.8 106.3L128.4 76.7L119.8 54.2L118.0 20.2L146.6 28.1L170.7 19.0L171.4 42.2L209.6 56.2L209.1 77.5L247.5 66.2L268.8 49.8L311.4 73.4L329.3 92.6Z"/><circle class="hof" cx="30.2" cy="270.0" r="11" style="animation-delay:-0.00s"/><circle class="punkt" cx="30.2" cy="270.0" r="3.6"/><circle class="hof" cx="54.8" cy="330.0" r="11" style="animation-delay:-0.37s"/><circle class="punkt" cx="54.8" cy="330.0" r="3.6"/><circle class="hof" cx="81.2" cy="363.0" r="11" style="animation-delay:-0.74s"/><circle class="punkt" cx="81.2" cy="363.0" r="3.6"/><circle class="hof" cx="83.1" cy="339.0" r="11" style="animation-delay:-1.11s"/><circle class="punkt" cx="83.1" cy="339.0" r="3.6"/><circle class="hof" cx="92.5" cy="297.0" r="11" style="animation-delay:-1.48s"/><circle class="punkt" cx="92.5" cy="297.0" r="3.6"/><circle class="hof" cx="103.8" cy="126.0" r="11" style="animation-delay:-1.85s"/><circle class="punkt" cx="103.8" cy="126.0" r="3.6"/><circle class="hof" cx="137.8" cy="48.0" r="11" style="animation-delay:-2.22s"/><circle class="punkt" cx="137.8" cy="48.0" r="3.6"/><circle class="hof" cx="143.5" cy="84.0" r="11" style="animation-delay:-2.59s"/><circle class="punkt" cx="143.5" cy="84.0" r="3.6"/><circle class="hof" cx="145.4" cy="357.0" r="11" style="animation-delay:-2.96s"/><circle class="punkt" cx="145.4" cy="357.0" r="3.6"/><circle class="hof" cx="149.1" cy="357.0" r="11" style="animation-delay:-3.33s"/><circle class="punkt" cx="149.1" cy="357.0" r="3.6"/><circle class="hof" cx="151.0" cy="360.0" r="11" style="animation-delay:-3.70s"/><circle class="punkt" cx="151.0" cy="360.0" r="3.6"/><circle class="hof" cx="151.0" cy="348.0" r="11" style="animation-delay:-4.07s"/><circle class="punkt" cx="151.0" cy="348.0" r="3.6"/><circle class="hof" cx="152.9" cy="354.0" r="11" style="animation-delay:-4.44s"/><circle class="punkt" cx="152.9" cy="354.0" r="3.6"/><circle class="hof" cx="152.9" cy="348.0" r="11" style="animation-delay:-4.81s"/><circle class="punkt" cx="152.9" cy="348.0" r="3.6"/><circle class="hof" cx="154.8" cy="51.0" r="11" style="animation-delay:-0.18s"/><circle class="punkt" cx="154.8" cy="51.0" r="3.6"/><circle class="hof" cx="166.1" cy="366.0" r="11" style="animation-delay:-0.55s"/><circle class="punkt" cx="166.1" cy="366.0" r="3.6"/><circle class="hof" cx="166.1" cy="363.0" r="11" style="animation-delay:-0.92s"/><circle class="punkt" cx="166.1" cy="363.0" r="3.6"/><circle class="hof" cx="169.9" cy="447.0" r="11" style="animation-delay:-1.29s"/><circle class="punkt" cx="169.9" cy="447.0" r="3.6"/><circle class="hof" cx="186.9" cy="303.0" r="11" style="animation-delay:-1.66s"/><circle class="punkt" cx="186.9" cy="303.0" r="3.6"/><circle class="hof" cx="196.3" cy="444.0" r="11" style="animation-delay:-2.03s"/><circle class="punkt" cx="196.3" cy="444.0" r="3.6"/><circle class="hof" cx="202.0" cy="366.0" r="11" style="animation-delay:-2.40s"/><circle class="punkt" cx="202.0" cy="366.0" r="3.6"/><circle class="hof" cx="202.0" cy="330.0" r="11" style="animation-delay:-2.77s"/><circle class="punkt" cx="202.0" cy="330.0" r="3.6"/><circle class="hof" cx="205.8" cy="423.0" r="11" style="animation-delay:-3.14s"/><circle class="punkt" cx="205.8" cy="423.0" r="3.6"/><circle class="hof" cx="205.8" cy="414.0" r="11" style="animation-delay:-3.51s"/><circle class="punkt" cx="205.8" cy="414.0" r="3.6"/><circle class="hof" cx="205.8" cy="405.0" r="11" style="animation-delay:-3.88s"/><circle class="punkt" cx="205.8" cy="405.0" r="3.6"/><circle class="hof" cx="207.7" cy="390.0" r="11" style="animation-delay:-4.25s"/><circle class="punkt" cx="207.7" cy="390.0" r="3.6"/><circle class="hof" cx="213.3" cy="417.0" r="11" style="animation-delay:-4.62s"/><circle class="punkt" cx="213.3" cy="417.0" r="3.6"/><circle class="hof" cx="213.3" cy="414.0" r="11" style="animation-delay:-4.99s"/><circle class="punkt" cx="213.3" cy="414.0" r="3.6"/><circle class="hof" cx="215.2" cy="312.0" r="11" style="animation-delay:-0.36s"/><circle class="punkt" cx="215.2" cy="312.0" r="3.6"/><circle class="hof" cx="215.2" cy="300.0" r="11" style="animation-delay:-0.73s"/><circle class="punkt" cx="215.2" cy="300.0" r="3.6"/><circle class="hof" cx="220.9" cy="306.0" r="11" style="animation-delay:-1.10s"/><circle class="punkt" cx="220.9" cy="306.0" r="3.6"/><circle class="hof" cx="222.8" cy="309.0" r="11" style="animation-delay:-1.47s"/><circle class="punkt" cx="222.8" cy="309.0" r="3.6"/><circle class="hof" cx="226.6" cy="360.0" r="11" style="animation-delay:-1.84s"/><circle class="punkt" cx="226.6" cy="360.0" r="3.6"/><circle class="hof" cx="226.6" cy="306.0" r="11" style="animation-delay:-2.21s"/><circle class="punkt" cx="226.6" cy="306.0" r="3.6"/><circle class="hof" cx="230.3" cy="297.0" r="11" style="animation-delay:-2.58s"/><circle class="punkt" cx="230.3" cy="297.0" r="3.6"/><circle class="hof" cx="236.0" cy="399.0" r="11" style="animation-delay:-2.95s"/><circle class="punkt" cx="236.0" cy="399.0" r="3.6"/><circle class="hof" cx="236.0" cy="396.0" r="11" style="animation-delay:-3.32s"/><circle class="punkt" cx="236.0" cy="396.0" r="3.6"/><circle class="hof" cx="239.8" cy="420.0" r="11" style="animation-delay:-3.69s"/><circle class="punkt" cx="239.8" cy="420.0" r="3.6"/><circle class="hof" cx="239.8" cy="174.0" r="11" style="animation-delay:-4.06s"/><circle class="punkt" cx="239.8" cy="174.0" r="3.6"/><circle class="hof" cx="241.7" cy="444.0" r="11" style="animation-delay:-4.43s"/><circle class="punkt" cx="241.7" cy="444.0" r="3.6"/><circle class="hof" cx="241.7" cy="426.0" r="11" style="animation-delay:-4.80s"/><circle class="punkt" cx="241.7" cy="426.0" r="3.6"/><circle class="hof" cx="243.5" cy="414.0" r="11" style="animation-delay:-0.17s"/><circle class="punkt" cx="243.5" cy="414.0" r="3.6"/><circle class="hof" cx="243.5" cy="231.0" r="11" style="animation-delay:-0.54s"/><circle class="punkt" cx="243.5" cy="231.0" r="3.6"/><circle class="hof" cx="243.5" cy="117.0" r="11" style="animation-delay:-0.91s"/><circle class="punkt" cx="243.5" cy="117.0" r="3.6"/><circle class="hof" cx="245.4" cy="411.0" r="11" style="animation-delay:-1.28s"/><circle class="punkt" cx="245.4" cy="411.0" r="3.6"/><circle class="hof" cx="245.4" cy="255.0" r="11" style="animation-delay:-1.65s"/><circle class="punkt" cx="245.4" cy="255.0" r="3.6"/><circle class="hof" cx="247.3" cy="315.0" r="11" style="animation-delay:-2.02s"/><circle class="punkt" cx="247.3" cy="315.0" r="3.6"/><circle class="hof" cx="251.1" cy="378.0" r="11" style="animation-delay:-2.39s"/><circle class="punkt" cx="251.1" cy="378.0" r="3.6"/><circle class="hof" cx="251.1" cy="369.0" r="11" style="animation-delay:-2.76s"/><circle class="punkt" cx="251.1" cy="369.0" r="3.6"/><circle class="hof" cx="253.0" cy="381.0" r="11" style="animation-delay:-3.13s"/><circle class="punkt" cx="253.0" cy="381.0" r="3.6"/><circle class="hof" cx="254.9" cy="402.0" r="11" style="animation-delay:-3.50s"/><circle class="punkt" cx="254.9" cy="402.0" r="3.6"/><circle class="hof" cx="254.9" cy="357.0" r="11" style="animation-delay:-3.87s"/><circle class="punkt" cx="254.9" cy="357.0" r="3.6"/><circle class="hof" cx="254.9" cy="186.0" r="11" style="animation-delay:-4.24s"/><circle class="punkt" cx="254.9" cy="186.0" r="3.6"/><circle class="hof" cx="256.8" cy="402.0" r="11" style="animation-delay:-4.61s"/><circle class="punkt" cx="256.8" cy="402.0" r="3.6"/><circle class="hof" cx="256.8" cy="315.0" r="11" style="animation-delay:-4.98s"/><circle class="punkt" cx="256.8" cy="315.0" r="3.6"/><circle class="hof" cx="258.7" cy="114.0" r="11" style="animation-delay:-0.35s"/><circle class="punkt" cx="258.7" cy="114.0" r="3.6"/><circle class="hof" cx="262.4" cy="417.0" r="11" style="animation-delay:-0.72s"/><circle class="punkt" cx="262.4" cy="417.0" r="3.6"/><circle class="hof" cx="264.3" cy="396.0" r="11" style="animation-delay:-1.09s"/><circle class="punkt" cx="264.3" cy="396.0" r="3.6"/><circle class="hof" cx="264.3" cy="111.0" r="11" style="animation-delay:-1.46s"/><circle class="punkt" cx="264.3" cy="111.0" r="3.6"/><circle class="hof" cx="266.2" cy="114.0" r="11" style="animation-delay:-1.83s"/><circle class="punkt" cx="266.2" cy="114.0" r="3.6"/><circle class="hof" cx="270.0" cy="402.0" r="11" style="animation-delay:-2.20s"/><circle class="punkt" cx="270.0" cy="402.0" r="3.6"/><circle class="hof" cx="279.4" cy="165.0" r="11" style="animation-delay:-2.57s"/><circle class="punkt" cx="279.4" cy="165.0" r="3.6"/><circle class="hof" cx="279.4" cy="108.0" r="11" style="animation-delay:-2.94s"/><circle class="punkt" cx="279.4" cy="108.0" r="3.6"/><circle class="hof" cx="290.7" cy="225.0" r="11" style="animation-delay:-3.31s"/><circle class="punkt" cx="290.7" cy="225.0" r="3.6"/><circle class="hof" cx="296.4" cy="426.0" r="11" style="animation-delay:-3.68s"/><circle class="punkt" cx="296.4" cy="426.0" r="3.6"/><circle class="hof" cx="296.4" cy="408.0" r="11" style="animation-delay:-4.05s"/><circle class="punkt" cx="296.4" cy="408.0" r="3.6"/><circle class="hof" cx="296.4" cy="264.0" r="11" style="animation-delay:-4.42s"/><circle class="punkt" cx="296.4" cy="264.0" r="3.6"/><circle class="hof" cx="298.3" cy="411.0" r="11" style="animation-delay:-4.79s"/><circle class="punkt" cx="298.3" cy="411.0" r="3.6"/><circle class="hof" cx="319.1" cy="228.0" r="11" style="animation-delay:-0.16s"/><circle class="punkt" cx="319.1" cy="228.0" r="3.6"/><circle class="hof" cx="324.7" cy="123.0" r="11" style="animation-delay:-0.53s"/><circle class="punkt" cx="324.7" cy="123.0" r="3.6"/><circle class="hof" cx="328.5" cy="219.0" r="11" style="animation-delay:-0.90s"/><circle class="punkt" cx="328.5" cy="219.0" r="3.6"/><circle class="hof" cx="341.7" cy="219.0" r="11" style="animation-delay:-1.27s"/><circle class="punkt" cx="341.7" cy="219.0" r="3.6"/><circle class="hof" cx="415.4" cy="432.0" r="11" style="animation-delay:-1.64s"/><circle class="punkt" cx="415.4" cy="432.0" r="3.6"/><circle class="hof" cx="432.3" cy="438.0" r="11" style="animation-delay:-2.01s"/><circle class="punkt" cx="432.3" cy="438.0" r="3.6"/></svg></div>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="h-fragen">
+  <div class="innen fragen">
+    <div class="links">
+      <h2 id="h-fragen">Häufige Fragen</h2>
+      <p>Ihre Frage ist nicht dabei? Schreiben Sie uns.</p>
+      <a class="knopf hell" href="kontakt.html">Frage stellen</a>
+    </div>
+    <div class="fragen-liste"><details><summary>Was brauchen wir am Park?</summary><p>Eine Steckdose. Der Sensor Hub bringt seine Netzwerkverbindung mit und ist in 30 Minuten installiert.</p></details><details><summary>Wie weit reicht die Prognose?</summary><p>Bis zwei Stunden voraus, mit einem Wert je Viertelstunde.</p></details><details><summary>Wie kommt die Prognose zu uns?</summary><p>Per API in Ihr Handels- oder Leitsystem.</p></details><details><summary>Was bringt die Prognose?</summary><p>1–2 € je MWh weniger Ausgleichsenergiekosten. Am meisten bringt sie bei Parks ab 5 MW.</p></details><details><summary>Wie läuft der Start ab?</summary><p>Wir installieren den Sensor Hub und trainieren das Modell. Im Schattentest läuft die Nuno-Prognose per API neben Ihrer eigenen, und wir werten die Ersparnis in Euro aus. Danach nutzen Sie die Prognose im Handel.</p></details><details><summary>Was kostet das?</summary><p>Die Ersparnis wird zwischen Direktvermarkter, Betreiber und Nuno Labs geteilt.</p></details></div>
+  </div>
+</section>
+
+<section class="schluss">
+  <div class="rad" aria-hidden="true"><img src="assets/zeichen.svg" alt="" width="520" height="520" loading="lazy"></div>
+  <h2 class="auf">Sehen Sie die Prognose an einem Ihrer eigenen Parks.</h2>
+  <div class="knoepfe auf"><a class="knopf" href="kontakt.html">Kontakt aufnehmen <svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+</section>
+</main>
+<footer class="fuss">
+  <div class="innen">
+    <div class="spalte">
+      <a class="marke" href="index.html"><img src="assets/zeichen.svg" alt="" width="28" height="28"><span>Nuno Labs</span></a>
+      <p style="margin-top:16px;max-width:30ch">Kurzfristprognosen für Solarparks.</p>
+      <a href="mailto:hello@nuno-labs.de">hello@nuno-labs.de</a>
+    </div>
+    <nav class="spalte" aria-label="Lösungen">
+      <p>Lösungen</p>
+      <ul><li><a href="direktvermarkter.html">Direktvermarkter</a></li><li><a href="anlagenbetreiber.html">Anlagenbetreiber</a></li><li><a href="netzbetreiber.html">Netzbetreiber</a></li><li><a href="batteriespeicher.html">Batteriespeicher Co-Location</a></li><li><a href="batteriespeicher-fca.html">Batteriespeicher FCA</a></li></ul>
+    </nav>
+    <nav class="spalte" aria-label="Weitere Seiten">
+      <p>Nuno Labs</p>
+      <ul><li><a href="technik.html">Technik</a></li><li><a href="karriere.html">Join us</a></li><li><a href="kontakt.html">Kontakt</a></li></ul>
+    </nav>
+    <p class="klein">© Nuno Labs</p>
+  </div>
+</footer>
+<script src="assets/daten.js" defer></script>
+<script src="assets/seite.js" defer></script>
+</body>
+</html>

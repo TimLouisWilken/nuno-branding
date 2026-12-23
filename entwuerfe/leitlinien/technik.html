@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de" data-thema="weiss">
+<head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nuno Labs – Technik P1</title>
+<meta name="description" content="Der Nuno Sensor Hub beobachtet den Himmel über dem Park, das Modell rechnet daraus die Leistung der nächsten zwei Stunden.">
+<link rel="icon" type="image/svg+xml" href="assets/zeichen.svg">
+<link rel="preload" href="assets/schrift/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/szene.css"><link rel="stylesheet" href="assets/stil.css"></head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<header class="nav" id="nav"><div class="w"><a class="marke" href="index.html" aria-label="Nuno Labs, zur Startseite"><img src="assets/zeichen.svg" alt="" width="26" height="26"><span>Nuno Labs</span></a>
+<nav aria-label="Hauptmenü"><a href="technik.html" class="da" aria-current="page">Technik</a><div class="dd"><a href="index.html#loesungen">Lösungen</a><div><a href="direktvermarkter.html">Direktvermarkter</a><a href="anlagenbetreiber.html">Anlagenbetreiber</a><a href="netzbetreiber.html">Netzbetreiber</a><a href="batteriespeicher.html">Batteriespeicher Co-Location</a><a href="batteriespeicher-fca.html">Batteriespeicher FCA</a></div></div><a href="karriere.html">Join us</a><a href="https://timlouiswilken.github.io/nuno-labs-website/en/index.html" hreflang="en" lang="en">EN</a><a class="kn" href="kontakt.html">Kontakt</a></nav>
+<details class="mm"><summary>Menü</summary><div><a href="technik.html">Technik</a><span>Lösungen</span><a href="direktvermarkter.html">Direktvermarkter</a><a href="anlagenbetreiber.html">Anlagenbetreiber</a><a href="netzbetreiber.html">Netzbetreiber</a><a href="batteriespeicher.html">Batteriespeicher Co-Location</a><a href="batteriespeicher-fca.html">Batteriespeicher FCA</a><a href="karriere.html">Join us</a><a href="kontakt.html">Kontakt</a><a href="https://timlouiswilken.github.io/nuno-labs-website/en/index.html" hreflang="en" lang="en">English</a></div></details></div></header>
+<main id="inhalt">
+<section class="kopf" id="hero"><div class="w"><h1>Eine Kamera am Park, ein Modell dahinter, eine Zahl für Ihr System.</h1><p class="gross leise">Der Sensor Hub beobachtet den Himmel über Ihrem Park. Das Modell verfolgt jede Wolke und rechnet aus, was die Anlage in den nächsten zwei Stunden liefert.</p></div></section>
+<section class="ab nah"><div class="w"><dl class="vier"><div><dt>Horizont</dt><dd>bis 2 Stunden</dd></div><div><dt>Auflösung</dt><dd>je Viertelstunde</dd></div><div><dt>Messung</dt><dd>am Standort</dd></div><div><dt>Lieferung</dt><dd>per API</dd></div></dl></div></section>
+<section class="rstory" id="story">
+  <div class="stage">
+    <div class="world" id="world">
+      <canvas id="cv"></canvas>
+      <svg id="ov">
+        <g id="ret"><line class="ret" x1="-600" x2="2520" y1="430" y2="430"/><line class="ret" x1="1220" x2="1220" y1="-400" y2="1480"/></g>
+        <circle class="orbit" cx="1400" cy="-370" r="820"/><g id="sun"><g transform="translate(1220 430) scale(1.5) translate(-1220 -430)"><circle class="disc" id="disc" cx="1220" cy="430" r="30"/><circle class="ring" cx="1220" cy="430" r="62"/><g id="ticks"></g></g></g>
+        <text class="sunlab" id="sunlab" x="1362" y="372">Sonne</text>
+        
+      </svg>
+    </div>
+    
+    <span class="rhint" id="hint">Scrollen lässt die Zeit laufen</span>
+    <div class="rcopy" id="copy">
+      <div><h2>Mit unserem Nuno Sensor Hub beobachten wir den Himmel.</h2></div>
+      <div><h2>Die Kamera am Park erkennt, welche Wolke die Sonne trifft.</h2><p><span>Form, Größe, Richtung und Tempo, Bild für Bild.</span></p></div>
+      <div><h2>Der Einbruch steht in der Prognose, lange bevor die Wolke da ist.</h2></div>
+    </div>
+    <aside class="rhud">
+      <header><span>Solarpark · Leistung jetzt</span><b><span id="mw">38,6</span><em>MW</em></b></header>
+            <svg viewBox="0 0 320 98"><line class="g" x1="0" x2="320" y1="8" y2="8"/><line class="g" x1="0" x2="320" y1="78" y2="78"/><g id="ax"></g><path class="b1" id="b1"/><path class="b2" id="b2"/><path class="f" id="fc"/><path class="m" id="me"/><line class="n" id="nowl" y1="0" y2="82"/><circle class="d" id="dot" r="3.5"/></svg>
+      <footer><span>Gemessen</span><span>Prognose</span><span class="bnd">Band 50 / 80 %</span></footer>
+    </aside>
+    <div class="prog"><i id="bar"></i></div>
+  </div>
+</section>
+<section class="ab"><div class="w"><div class="zwei"><div data-rv><h2>Mehrere Signale, ein Modell, eine Prognose.</h2><p class="leise">Der Sensor Hub misst am Park mehr als ein Signal: das Bild der Kamera, die Temperatur und weitere Messwerte. Unser Modell macht daraus eine Prognose der Leistung, und die kommt per API in Ihr Handels- oder Leitsystem.</p></div>
+<div class="schau" data-rv><svg viewBox="0 0 466 250" role="img" aria-label="Der Sensor Hub liefert mehrere Signale, das Modell macht daraus eine Prognose per API"><rect class="hub" x="8" y="14" width="202" height="222" rx="10"/><text class="u" x="22" y="37">Sensor Hub</text><path class="li" d="M196 72C226 72 222 125 250 125"/><path class="li" d="M196 125C226 125 222 125 250 125"/><path class="li" d="M196 178C226 178 222 125 250 125"/><path class="li" d="M298 125H336"/><g class="kn"><rect x="22" y="52" width="174" height="40" rx="3"/><circle class="ic" cx="40" cy="72" r="6.5"/><circle cx="40" cy="72" r="2.2" style="fill:var(--papier)"/><text x="58" y="77">Kamera</text></g><g class="kn"><rect x="22" y="105" width="174" height="40" rx="3"/><path class="ic" d="M40 116v9"/><circle class="ic" cx="40" cy="129" r="3.6"/><text x="58" y="130">Temperatur</text></g><g class="kn"><rect x="22" y="158" width="174" height="40" rx="3"/><circle cx="34" cy="178" r="1.6" style="fill:var(--papier)"/><circle cx="40" cy="178" r="1.6" style="fill:var(--papier)"/><circle cx="46" cy="178" r="1.6" style="fill:var(--papier)"/><text x="58" y="183">Weitere Sensoren</text></g><g class="kern"><rect x="250" y="101" width="48" height="48" rx="6"/><circle cx="274" cy="125" r="5.5" style="fill:var(--nacht)"/><line x1="283.0" y1="125.0" x2="290.0" y2="125.0" style="stroke:var(--nacht);stroke-width:1.4"/><line x1="280.4" y1="131.4" x2="285.3" y2="136.3" style="stroke:var(--nacht);stroke-width:1.4"/><line x1="274.0" y1="134.0" x2="274.0" y2="141.0" style="stroke:var(--nacht);stroke-width:1.4"/><line x1="267.6" y1="131.4" x2="262.7" y2="136.3" style="stroke:var(--nacht);stroke-width:1.4"/><line x1="265.0" y1="125.0" x2="258.0" y2="125.0" style="stroke:var(--nacht);stroke-width:1.4"/><line x1="267.6" y1="118.6" x2="262.7" y2="113.7" style="stroke:var(--nacht);stroke-width:1.4"/><line x1="274.0" y1="116.0" x2="274.0" y2="109.0" style="stroke:var(--nacht);stroke-width:1.4"/><line x1="280.4" y1="118.6" x2="285.3" y2="113.7" style="stroke:var(--nacht);stroke-width:1.4"/></g><g class="kn"><rect x="336" y="103" width="122" height="44" rx="3"/><path class="ic" d="M348 131l6-9 6 5 7-11 6 8"/><text x="382" y="130">Prognose</text></g><text class="u" x="274" y="170" text-anchor="middle">Modell</text><text class="u" x="397" y="170" text-anchor="middle">per API</text></svg></div></div></div></section>
+<section class="ab"><div class="w"><div class="zwei hubk"><div class="film" data-rv><video muted playsinline preload="none" poster="assets/bilder/sensor-hub.jpg" src="assets/bilder/sensor-hub.mp4" aria-label="Der Nuno Sensor Hub"></video></div>
+<div data-rv><h2>Steht am Park und sieht den Himmel von Horizont zu Horizont.</h2><ul class="punkte"><li>Netzwerk integriert</li><li>Nur eine Steckdose notwendig</li><li>Installierbar in 30 Minuten</li></ul></div></div></div></section>
+<section class="ab"><div class="w"><h2 data-rv>Wettermodelle kennen den Tag. Die Kamera kennt die Wolke.</h2><ul class="drei"><li data-rv><h3>Wettermodell: kennt den Tag</h3><p>Rechnet in Kilometern und Stunden. Die einzelne Wolke über einem Park kommt darin nicht vor.</p></li><li data-rv><h3>Satellit: kennt das Wolkenfeld</h3><p>Sieht Bewölkung von oben, löst aber die einzelne Wolke über einem Park nicht auf.</p></li><li data-rv><h3>Himmelskamera: kennt die Wolke</h3><p>Steht am Park und sieht jede Wolke, bevor ihr Schatten die Module erreicht.</p></li></ul></div></section>
+<section class="ab graf"><div class="w"><h2 data-rv>Wo eine herkömmliche Prognose glättet, folgt Nuno den Wolken.</h2>
+<div data-rv><div class="lam" data-gap role="img" aria-label="Ein wolkiger Tag an einem Solarpark: Die gemessene Leistung springt mit jeder Wolke. Eine herkömmliche Prognose zieht einen glatten Bogen hindurch, die Nuno-Prognose folgt den Wolken."><canvas></canvas></div>
+<div class="unter"><ul class="leg"><li><i></i>Gemessen</li><li class="g"><i></i>Herkömmliche Prognose</li><li class="n"><i></i>Nuno</li></ul><span>Echter Tag eines Solarparks, 6. Mai 2026 · Leistung je Viertelstunde in % der Anlagenleistung</span></div></div></div></section>
+<section class="schluss"><div class="w"><h2 data-rv>Sehen Sie die Prognose an einem Ihrer eigenen Parks.</h2><a class="kn" href="kontakt.html">Kontakt</a></div></section>
+</main>
+<footer class="fuss"><div class="w"><a class="marke" href="index.html" aria-label="Nuno Labs, zur Startseite"><img src="assets/zeichen.svg" alt="" width="26" height="26"><span>Nuno Labs</span></a><a href="technik.html">Technik</a><a href="karriere.html">Join us</a><a href="mailto:hello@nuno-labs.de">hello@nuno-labs.de</a><a href="https://www.linkedin.com/company/108688273/">LinkedIn</a><a href="https://timlouiswilken.github.io/nuno-labs-website/impressum.html">Impressum</a><a href="https://timlouiswilken.github.io/nuno-labs-website/datenschutz.html">Datenschutz</a><a href="https://timlouiswilken.github.io/nuno-labs-website/impressum.html#bildnachweise">Bildquellen</a><span>© 2026 Nuno GmbH</span></div></footer>
+<script src="assets/daten.js" defer></script><script src="assets/welle.js" defer></script><script src="assets/seite.js" defer></script><script src="assets/wolken.js" defer></script><script src="assets/szene.js" defer></script>
+</body></html>

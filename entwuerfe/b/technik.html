@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Technik · Nuno Labs</title>
+<meta name="description" content="Der Sensor Hub beobachtet den Himmel über Ihrem Park. Das Modell verfolgt jede Wolke und rechnet aus, was die Anlage in den nächsten zwei Stunden liefert.">
+<meta name="theme-color" content="#0c0a08">
+<link rel="icon" href="assets/zeichen.svg" type="image/svg+xml">
+<link rel="preload" href="assets/schrift/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/stil.css">
+<script>document.documentElement.classList.add('js');if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('bewegt')</script>
+<script src="assets/daten.js" defer></script>
+<script src="assets/seite.js" defer></script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <a class="marke" href="index.html" aria-label="Nuno Labs, zur Startseite"><img src="assets/zeichen.svg" alt="" width="28" height="28"><span>Nuno Labs</span></a>
+  <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="menue">Menü</button>
+  <nav id="menue" class="menue" aria-label="Hauptmenü">
+    <ul>
+      <li><a href="technik.html" aria-current="page">Technik</a></li>
+      <li class="hat-unter"><button type="button" aria-expanded="false" aria-controls="menue-loesungen">Lösungen</button>
+        <ul id="menue-loesungen"><li><a href="direktvermarkter.html">Direktvermarkter</a></li><li><a href="anlagenbetreiber.html">Anlagenbetreiber</a></li><li><a href="netzbetreiber.html">Netzbetreiber</a></li><li><a href="batteriespeicher.html">Batteriespeicher Co-Location</a></li><li><a href="batteriespeicher-fca.html">Batteriespeicher FCA</a></li></ul>
+      </li>
+      <li><a href="karriere.html">Join us</a></li>
+      <li><a class="zum-kontakt" href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="inhalt">
+<section class="buehne kopfbuehne flach">
+  <canvas class="licht" data-licht="kegel" aria-hidden="true"></canvas>
+  <div class="schleier"></div>
+  <div class="rahmen kopf-inhalt">
+    <h1>Eine Kamera am Park, ein Modell dahinter, eine Zahl für Ihr System.</h1>
+    <p class="gross">Der Sensor Hub beobachtet den Himmel über Ihrem Park. Das Modell verfolgt jede Wolke und rechnet aus, was die Anlage in den nächsten zwei Stunden liefert.</p>
+    <dl class="eckdaten">
+      <div><dt>Horizont</dt><dd>bis 2 Stunden</dd></div>
+      <div><dt>Auflösung</dt><dd>je Viertelstunde</dd></div>
+      <div><dt>Messung</dt><dd>am Standort</dd></div>
+      <div><dt>Lieferung</dt><dd>per API</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="lese">
+  <div class="rahmen signale">
+    <h2 data-ein>Mehrere Signale, ein Modell, eine Prognose.</h2>
+    <p class="gross" data-ein style="--v:.1s">Der Sensor Hub misst am Park mehr als ein Signal: das Bild der Kamera, die Temperatur und weitere Messwerte. Unser Modell macht daraus eine Prognose der Leistung, und die kommt per API in Ihr Handels- oder Leitsystem.</p>
+  </div>
+</section>
+<section class="buehne zeitlauf" aria-label="Der Nuno Sensor Hub">
+  <div class="zeitlauf-fest">
+    <img class="ersatzbild" src="assets/bilder/sensor-hub-gross.jpg" alt="Der Nuno Sensor Hub vor dunklem Grund" width="2880" height="1440" loading="lazy">
+    <video muted playsinline preload="none" data-src="assets/bilder/sensor-hub-scroll.mp4" aria-hidden="true" tabindex="-1"></video>
+    <div class="zeitlauf-saetze">
+      <div><h2>Mit unserem Nuno Sensor Hub beobachten wir den Himmel.</h2></div>
+      <div><h2>Die Kamera am Park erkennt, welche Wolke die Sonne trifft.</h2><p class="gross">Form, Größe, Richtung und Tempo, Bild für Bild.</p></div>
+      <div><h2>Steht am Park und sieht den Himmel von Horizont zu Horizont.</h2>
+        <ul class="merkmale"><li>Netzwerk integriert</li><li>Nur eine Steckdose notwendig</li><li>Installierbar in 30 Minuten</li></ul></div>
+    </div>
+    <p class="hinweis" aria-hidden="true">Scrollen lässt die Zeit laufen</p>
+  </div>
+</section>
+<section class="lese">
+  <div class="rahmen">
+    <div class="kurven-kopf">
+      <h2 data-ein>Der Einbruch steht in der Prognose, lange bevor die Wolke da ist.</h2>
+      <ul class="legende" aria-label="Legende">
+        <li class="l-mess"><i></i>Gemessen</li>
+        <li class="l-nuno"><i></i>Prognose</li>
+      </ul>
+    </div>
+    <figure>
+      <div class="kurve" data-kurve="lauf"></div>
+      <div class="zeitregler">
+        <label for="zeit">Zeitpunkt der Prognose</label>
+        <input type="range" id="zeit" min="0" max="39" step="1" value="6">
+        <div><output for="zeit"></output><button class="knopf knopf-schwarz" type="button" data-zeit>Zeit anhalten</button></div>
+      </div>
+      <figcaption class="kurven-fuss klein leise"><span>Solarpark · Leistung in % der Anlagenleistung · Prognose für die jeweils nächsten zwei Stunden</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="lese vergleich">
+  <div class="rahmen">
+    <h2 data-ein>Wettermodelle kennen den Tag. Die Kamera kennt die Wolke.</h2>
+    <ol class="stufen">
+      <li data-ein><span class="mass" aria-hidden="true"><i></i></span><h3>Wettermodell: kennt den Tag</h3><p>Rechnet in Kilometern und Stunden. Die einzelne Wolke über einem Park kommt darin nicht vor.</p></li>
+      <li data-ein style="--v:.1s"><span class="mass" aria-hidden="true"><i></i></span><h3>Satellit: kennt das Wolkenfeld</h3><p>Sieht Bewölkung von oben, löst aber die einzelne Wolke über einem Park nicht auf.</p></li>
+      <li data-ein style="--v:.2s"><span class="mass" aria-hidden="true"><i></i></span><h3>Himmelskamera: kennt die Wolke</h3><p>Steht am Park und sieht jede Wolke, bevor ihr Schatten die Module erreicht.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="lese">
+  <div class="rahmen">
+    <div class="kurven-kopf">
+      <h2 data-ein>Wo eine herkömmliche Prognose glättet, folgt Nuno den Wolken.</h2>
+      <ul class="legende" aria-label="Legende">
+        <li class="l-mess"><i></i>Gemessen <b data-wert="m"></b></li>
+        <li class="l-konv"><i></i>Herkömmliche Prognose <b data-wert="k"></b></li>
+        <li class="l-nuno"><i></i>Nuno <b data-wert="n"></b></li>
+      </ul>
+    </div>
+    <figure>
+      <div class="kurve" data-kurve="tag"></div>
+      <figcaption class="kurven-fuss klein leise"><span>Echter Tag eines Solarparks, 6. Mai 2026 · Leistung je Viertelstunde in % der Anlagenleistung</span><b data-wert="t" aria-live="polite"></b></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="buehne schluss">
+  <canvas class="licht" data-licht="aufgang" aria-hidden="true"></canvas>
+  <div class="schleier"></div>
+  <div class="rahmen schluss-inhalt">
+    <h2>Sehen Sie die Prognose an einem Ihrer eigenen Parks.</h2>
+    <a class="knopf" href="kontakt.html">Kontakt aufnehmen <svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+  </div>
+</section>
+</main>
+<footer class="fuss">
+  <div class="rahmen fuss-raster">
+    <div>
+      <a class="marke" href="index.html" aria-label="Nuno Labs, zur Startseite"><img src="assets/zeichen.svg" alt="" width="28" height="28"><span>Nuno Labs</span></a>
+    </div>
+    <nav aria-label="Seiten">
+      <h2>Nuno Labs</h2>
+      <ul><li><a href="technik.html">Technik</a></li><li><a href="karriere.html">Join us</a></li><li><a href="kontakt.html">Kontakt</a></li></ul>
+    </nav>
+    <nav aria-label="Lösungen">
+      <h2>Lösungen</h2>
+      <ul><li><a href="direktvermarkter.html">Direktvermarkter</a></li><li><a href="anlagenbetreiber.html">Anlagenbetreiber</a></li><li><a href="netzbetreiber.html">Netzbetreiber</a></li><li><a href="batteriespeicher.html">Batteriespeicher Co-Location</a></li><li><a href="batteriespeicher-fca.html">Batteriespeicher FCA</a></li></ul>
+    </nav>
+    <div>
+      <h2>E-Mail</h2>
+      <a class="fuss-post" href="mailto:hello@nuno-labs.de">hello@nuno-labs.de</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

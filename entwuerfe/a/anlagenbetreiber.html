@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Anlagenbetreiber · Nuno Labs</title>
+<meta name="description" content="Ein Sensor Hub am Standort macht aus Ihrem Solarpark einen Park, dessen Einspeisung man kennt, bevor sie entsteht.">
+<link rel="icon" href="assets/zeichen.svg" type="image/svg+xml">
+<link rel="preload" href="assets/schrift/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/stil.css">
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopfleiste">
+  <a class="marke" href="index.html"><img src="assets/zeichen.svg" alt="" width="28" height="28"><span>Nuno Labs</span></a>
+  <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="menue">Menü</button>
+  <nav id="menue" aria-label="Hauptmenü">
+    <ul>
+      <li><a href="technik.html">Technik</a></li>
+      <li class="hat-unter"><button type="button" aria-expanded="false" aria-controls="unter">Lösungen <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <ul class="unter" id="unter"><li><a href="direktvermarkter.html">Direktvermarkter</a></li><li><a href="anlagenbetreiber.html" aria-current="page">Anlagenbetreiber</a></li><li><a href="netzbetreiber.html">Netzbetreiber</a></li><li><a href="batteriespeicher.html">Batteriespeicher Co-Location</a></li><li><a href="batteriespeicher-fca.html">Batteriespeicher FCA</a></li></ul>
+      </li>
+      <li><a href="karriere.html">Join us</a></li>
+      <li><a class="knopf klein" href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="inhalt">
+<div class="klemme">
+<section class="innen seitenkopf">
+  <div class="schein links" aria-hidden="true"></div>
+  <div>
+    <h1>Derselbe Park. Mehr Erlös.</h1>
+    <p class="gross">Ein Sensor Hub am Standort macht aus Ihrem Solarpark einen Park, dessen Einspeisung man kennt, bevor sie entsteht.</p>
+    <div class="knoepfe"><a class="knopf" href="kontakt.html">Kontakt aufnehmen <svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a><a class="knopf hell" href="technik.html">So funktioniert es</a></div>
+  </div>
+  <figure class="lichtbild "><img src="assets/bilder/park-landschaft.jpg" alt="Solarpark in grüner Landschaft" width="1600" height="1066" fetchpriority="high"><span class="schatten" aria-hidden="true"></span><span class="schatten zwei" aria-hidden="true"></span></figure>
+</section>
+</div>
+
+<section class="abschnitt" aria-labelledby="h-problem">
+  <div class="innen problem">
+    <h2 id="h-problem" class="auf">Ihr Park liefert zuverlässig. Seine Prognose nicht.</h2>
+    <div class="texte auf"><p class="gross">Je schlechter sich die Einspeisung eines Parks vorhersagen lässt, desto teurer ist seine Vermarktung. Diesen Abschlag tragen am Ende Sie.</p><p class="gross">Nuno Labs misst dort, wo die Unsicherheit entsteht: am Himmel direkt über Ihren Modulen.</p></div>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="h-liefern">
+  <div class="innen">
+    <h2 id="h-liefern" class="auf">Was wir liefern.</h2>
+    <div class="liefern"><article class="auf"><h3>Messung am Standort</h3><p>Ein Sensor Hub am Park. Die Anlage selbst bleibt, wie sie ist.</p></article><article class="auf"><h3>Eine Prognose, die sich vermarkten lässt</h3><p>Ihr Direktvermarkter bekommt Werte, mit denen er handeln kann.</p></article><article class="auf"><h3>Ein Argument in der Verhandlung</h3><p>Ein Park mit belastbarer Kurzfristprognose ist ein anderer Vertragspartner.</p></article></div>
+  </div>
+</section>
+
+<section class="abschnitt" data-vergleich aria-labelledby="h-grafik">
+  <div class="innen">
+    <div class="grafik-kopf auf">
+      <h2 id="h-grafik">Was Ihr Park in den nächsten zwei Stunden liefert, steht schon in der Kurve.</h2>
+      <div class="legende" role="group" aria-label="Kurven ein- und ausblenden">
+        <button type="button" class="mess" data-reihe="mess" aria-pressed="true"><i></i>Gemessen</button>
+        <button type="button" class="konv" data-reihe="konv" aria-pressed="true"><i></i>Herkömmliche Prognose</button>
+        <button type="button" class="nuno" data-reihe="nuno" aria-pressed="true"><i></i>Nuno</button>
+      </div>
+    </div>
+    <div class="grafik" tabindex="0" role="group" aria-label="Kurvenbild: gemessene Leistung, herkömmliche Prognose und Nuno-Prognose über einen Tag. Mit den Pfeiltasten links und rechts lassen sich die Werte je Viertelstunde ablesen."></div>
+    <p class="ablesung" aria-live="polite"></p>
+    <p class="unterzeile">Echter Tag eines Solarparks, 6. Mai 2026 · Leistung je Viertelstunde in % der Anlagenleistung</p>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="h-schritte">
+  <div class="innen">
+    <h2 id="h-schritte" class="auf" style="max-width:16ch">Vom ersten Gespräch zur ersten Prognose.</h2>
+    <ol class="schritte"><li class="auf"><h3>Standort wählen</h3><p>Wir sehen uns gemeinsam an, an welchem Park eine Kurzfristprognose am meisten bringt.</p></li><li class="auf"><h3>Sensor Hub aufstellen</h3><p>Der Hub kommt an den Park. Die Anlage selbst bleibt unverändert.</p></li><li class="auf"><h3>Gegen heute messen</h3><p>Sie vergleichen unsere Prognose mit der, die Sie heute nutzen. Die Zahlen entscheiden.</p></li></ol>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="h-andere">
+  <div class="innen loesungen">
+    <div class="links"><h2 id="h-andere" class="auf">Dieselbe Prognose, andere Aufgabe.</h2></div>
+    <ul class="zeilen"><li><a href="direktvermarkter.html"><h3>Direktvermarkter</h3><p>Handeln Sie die Rampe, statt sie als Ausgleichsenergie zu bezahlen.</p><span class="kreis" aria-hidden="true"><svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a></li><li><a href="netzbetreiber.html"><h3>Netzbetreiber</h3><p>Die Einspeisung der nächsten zwei Stunden, Park für Park.</p><span class="kreis" aria-hidden="true"><svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a></li><li><a href="batteriespeicher.html"><h3>Batteriespeicher Co-Location</h3><p>Co-Location fahren, als wüssten Sie, was die Sonne vorhat.</p><span class="kreis" aria-hidden="true"><svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a></li><li><a href="batteriespeicher-fca.html"><h3>Batteriespeicher FCA</h3><p>Das Leistungsband hängt an der Einstrahlung. Wir sagen sie voraus.</p><span class="kreis" aria-hidden="true"><svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a></li></ul>
+  </div>
+</section>
+
+<section class="schluss">
+  <div class="rad" aria-hidden="true"><img src="assets/zeichen.svg" alt="" width="520" height="520" loading="lazy"></div>
+  <h2 class="auf">Sehen Sie die Prognose an einem Ihrer eigenen Parks.</h2>
+  <div class="knoepfe auf"><a class="knopf" href="kontakt.html">Kontakt aufnehmen <svg class="pfeil" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+</section>
+</main>
+<footer class="fuss">
+  <div class="innen">
+    <div class="spalte">
+      <a class="marke" href="index.html"><img src="assets/zeichen.svg" alt="" width="28" height="28"><span>Nuno Labs</span></a>
+      <p style="margin-top:16px;max-width:30ch">Kurzfristprognosen für Solarparks.</p>
+      <a href="mailto:hello@nuno-labs.de">hello@nuno-labs.de</a>
+    </div>
+    <nav class="spalte" aria-label="Lösungen">
+      <p>Lösungen</p>
+      <ul><li><a href="direktvermarkter.html">Direktvermarkter</a></li><li><a href="anlagenbetreiber.html">Anlagenbetreiber</a></li><li><a href="netzbetreiber.html">Netzbetreiber</a></li><li><a href="batteriespeicher.html">Batteriespeicher Co-Location</a></li><li><a href="batteriespeicher-fca.html">Batteriespeicher FCA</a></li></ul>
+    </nav>
+    <nav class="spalte" aria-label="Weitere Seiten">
+      <p>Nuno Labs</p>
+      <ul><li><a href="technik.html">Technik</a></li><li><a href="karriere.html">Join us</a></li><li><a href="kontakt.html">Kontakt</a></li></ul>
+    </nav>
+    <p class="klein">© Nuno Labs</p>
+  </div>
+</footer>
+<script src="assets/daten.js" defer></script>
+<script src="assets/seite.js" defer></script>
+</body>
+</html>

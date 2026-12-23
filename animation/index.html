@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuno Labs · Logo-Animation (GSAP V2)</title>
+<!-- GSAP 3.15.1 inkl. Plugins, seit 2025 kostenlos (auch kommerziell) -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/CustomEase.min.js"></script>
+<style>
+:root{
+  --tiefglut:#F43E0A; --grund:#FFFFFF; --schrift:#08080A;
+  --ui:#08080A; --mut:rgba(8,8,10,.56); --haar:rgba(8,8,10,.13); --flaeche:rgba(8,8,10,.045);
+}
+[data-thema=dunkel]{
+  --grund:#08080A; --schrift:#FFFFFF;
+  --ui:#FFFFFF; --mut:rgba(255,255,255,.58); --haar:rgba(255,255,255,.16); --flaeche:rgba(255,255,255,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--grund);color:var(--ui);font-family:Inter,-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+  -webkit-font-smoothing:antialiased;transition:background-color .35s ease,color .35s ease;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:40px 48px}
+h1{font-size:26px;font-weight:600;letter-spacing:-.025em;margin:0;align-self:stretch;max-width:1280px;margin-inline:auto;width:100%}
+.buehne{width:100%;max-width:1280px;aspect-ratio:16/9;border-radius:28px;border:1px solid var(--haar);overflow:hidden;background:var(--grund);transition:background-color .35s ease}
+.buehne svg{display:block;width:100%;height:100%}
+.leiste{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+button{font:inherit;font-size:15px;font-weight:500;border-radius:999px;padding:11px 22px;border:1.5px solid var(--haar);
+  background:transparent;color:var(--ui);cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+button:hover{background:var(--flaeche)}
+button:focus-visible{outline:2px solid var(--tiefglut);outline-offset:3px}
+button.haupt{background:var(--tiefglut);border-color:var(--tiefglut);color:#fff}
+button.haupt:hover{background:#D62A04;border-color:#D62A04}
+.gruppe{display:inline-flex;padding:4px;border-radius:999px;border:1.5px solid var(--haar);gap:2px}
+.gruppe button{border:none;padding:8px 18px}
+.gruppe button[aria-pressed=true]{background:var(--ui);color:var(--grund)}
+.zeit{font:13px ui-monospace,"SF Mono",Menlo,monospace;color:var(--mut);min-width:64px;text-align:right;padding:0 6px}
+/* Export: nur die Bühne, randlos */
+body.export{padding:0;gap:0;display:block}
+body.export h1,body.export .leiste{display:none}
+body.export .buehne{max-width:none;width:100vw;height:100vh;aspect-ratio:auto;border:none;border-radius:0}
+body.transparent,body.transparent .buehne{background:transparent!important}
+#zeichen path{fill:none;stroke:var(--tiefglut);stroke-width:51;stroke-linecap:butt}
+#wort{fill:var(--schrift);transition:fill .35s ease}
+.bs{will-change:transform}
+</style>
+</head>
+<body>
+<h1>Nuno Labs · Logo-Animation mit Schriftzug</h1>
+<div class="buehne">
+  <!-- Bildausschnitt wie Variante 7 (16:9): Mitte des fertigen Logos = 1511,5 / 300 -->
+  <svg id="buehne" viewBox="-1688.5 -1500 6400 3600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Nuno Labs Logo">
+    <defs>
+      <!-- Maske für den Schriftzug: Buchstaben steigen von der Grundlinie auf -->
+      <clipPath id="maske" clipPathUnits="userSpaceOnUse"><rect x="700" y="80" width="2400" height="395"/></clipPath>
+    </defs>
+    <g id="logo">
+      <g id="verschub">
+        <g id="zeichen">
+          <path class="arm"/><path class="arm"/><path class="arm"/><path class="arm"/>
+        </g>
+        <g id="wort" clip-path="url(#maske)">
+          <g transform="translate(786.7 461.7)">
+            <g class="bs"><path transform="translate(0.00 0) scale(0.21701 -0.21701)" d="M150 0V1490H452L967 669Q1007 605 1054.0 519.5Q1101 434 1150 322Q1145 394 1141.5 465.5Q1138 537 1136.0 600.0Q1134 663 1134 708V1490H1405V0H1102L637 739Q598 802 563.5 862.5Q529 923 491.0 995.0Q453 1067 403 1164Q411 1026 416.5 914.0Q422 802 422 740V0Z"/></g>
+            <g class="bs"><path transform="translate(324.12 0) scale(0.21701 -0.21701)" d="M521 -14Q406 -14 320.0 35.0Q234 84 186.0 178.5Q138 273 138 407V1118H398V447Q398 335 456.5 271.0Q515 207 617 207Q686 207 739.5 237.5Q793 268 824.0 325.0Q855 382 855 463V1118H1116V0H869L867 224Q817 104 730.0 45.0Q643 -14 521 -14Z"/></g>
+            <g class="bs"><path transform="translate(582.93 0) scale(0.21701 -0.21701)" d="M398 655V0H138V1118H384L387 895Q487 1132 733 1132Q848 1132 934.0 1083.0Q1020 1034 1067.5 940.0Q1115 846 1115 711V0H855V671Q855 784 797.0 847.5Q739 911 637 911Q568 911 514.0 881.0Q460 851 429.0 793.5Q398 736 398 655Z"/></g>
+            <g class="bs"><path transform="translate(841.51 0) scale(0.21701 -0.21701)" d="M623 -23Q501 -23 402.5 18.5Q304 60 234.0 136.0Q164 212 126.5 318.0Q89 424 89 553Q89 684 126.5 790.0Q164 896 234.0 973.0Q304 1050 402.5 1091.0Q501 1132 623 1132Q745 1132 844.0 1091.0Q943 1050 1013.0 973.0Q1083 896 1120.5 790.0Q1158 684 1158 553Q1158 424 1120.5 318.0Q1083 212 1013.0 136.0Q943 60 844.0 18.5Q745 -23 623 -23ZM623 188Q714 188 774.0 237.0Q834 286 864.0 369.0Q894 452 894 554Q894 657 864.0 740.0Q834 823 774.0 872.0Q714 921 623 921Q533 921 473.0 872.0Q413 823 383.5 740.0Q354 657 354 554Q354 452 383.5 369.0Q413 286 473.0 237.0Q533 188 623 188Z"/></g>
+            <g class="bs"><path transform="translate(1197.44 0) scale(0.21701 -0.21701)" d="M150 0V1490H417V225H1075V0Z"/></g>
+            <g class="bs"><path transform="translate(1435.41 0) scale(0.21701 -0.21701)" d="M450 -23Q344 -23 259.0 15.5Q174 54 125.0 129.0Q76 204 76 314Q76 409 111.5 470.5Q147 532 208.0 569.0Q269 606 345.0 625.0Q421 644 502 653Q599 664 660.0 672.0Q721 680 749.5 698.0Q778 716 778 754V759Q778 841 728.0 886.5Q678 932 583 932Q518 932 470.5 912.0Q423 892 393.0 860.0Q363 828 349 791L108 840Q141 939 210.0 1003.5Q279 1068 374.5 1100.0Q470 1132 582 1132Q645 1132 709.5 1120.5Q774 1109 833.0 1082.5Q892 1056 938.0 1011.5Q984 967 1011.0 901.5Q1038 836 1038 747V0H789V154H779Q755 106 711.0 66.0Q667 26 602.0 1.5Q537 -23 450 -23ZM517 170Q597 170 656.0 202.0Q715 234 747.5 286.5Q780 339 780 401V533Q767 523 736.5 514.0Q706 505 668.5 498.5Q631 492 594.5 486.5Q558 481 533 478Q475 470 428.5 451.5Q382 433 355.0 400.5Q328 368 328 317Q328 244 381.5 207.0Q435 170 517 170Z"/></g>
+            <g class="bs"><path transform="translate(1677.28 0) scale(0.21701 -0.21701)" d="M728 -20Q656 -20 602.5 -1.0Q549 18 511.5 48.0Q474 78 449.0 112.5Q424 147 409 177H392V0H138V1490H398V933H409Q424 963 448.0 997.0Q472 1031 509.0 1062.0Q546 1093 600.0 1112.5Q654 1132 729 1132Q826 1132 909.5 1094.5Q993 1057 1056.0 984.0Q1119 911 1154.5 804.0Q1190 697 1190 557Q1190 419 1155.5 312.0Q1121 205 1058.5 131.0Q996 57 911.5 18.5Q827 -20 728 -20ZM658 194Q745 194 804.0 241.5Q863 289 893.0 371.0Q923 453 923 558Q923 662 893.5 743.5Q864 825 805.0 871.5Q746 918 658 918Q572 918 513.0 873.5Q454 829 423.5 748.0Q393 667 393 558Q393 449 424.0 367.0Q455 285 514.0 239.5Q573 194 658 194Z"/></g>
+            <g class="bs"><path transform="translate(1941.29 0) scale(0.21701 -0.21701)" d="M561 -23Q433 -23 333.5 14.0Q234 51 171.0 122.0Q108 193 88 294L331 340Q375 176 566 176Q662 176 718.5 214.5Q775 253 775 310Q775 405 624 438L433 479Q119 547 119 792Q119 896 176.0 972.0Q233 1048 334.5 1090.0Q436 1132 570 1132Q697 1132 788.0 1096.0Q879 1060 936.0 995.5Q993 931 1015 844L783 798Q764 857 713.5 897.5Q663 938 573 938Q518 938 474.0 921.5Q430 905 404.5 875.5Q379 846 379 808Q379 759 416.0 727.5Q453 696 538 677L728 637Q887 603 964.0 528.0Q1041 453 1041 335Q1041 256 1006.0 190.0Q971 124 907.0 76.5Q843 29 755.0 3.0Q667 -23 561 -23Z"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </svg>
+</div>
+<div class="leiste">
+  <button class="haupt" id="nochmal">Nochmal abspielen</button>
+  <button id="langsam" aria-pressed="false">Langsam</button>
+  <span class="gruppe" role="group" aria-label="Thema">
+    <button data-thema="hell" aria-pressed="true">Hell</button>
+    <button data-thema="dunkel" aria-pressed="false">Dunkel</button>
+  </span>
+  <span class="zeit" id="zeit">0,00 s</span>
+</div>
+<script>
+gsap.registerPlugin(DrawSVGPlugin, CustomEase);
+
+const Q = new URLSearchParams(location.search);
+const EXPORT = Q.has("export"), STILL = Q.get("still") === "1";
+if (EXPORT) document.body.classList.add("export");
+if (Q.get("transparent") === "1") document.body.classList.add("transparent");
+setzeThema(Q.get("thema") || "hell");
+
+// ---------- Geometrie (Einheiten des Zeichens, Mitte 300/300) ----------
+// Mittellinie eines Arms: langer Anlauf von weit außen, gerade bis 100 vor der Mitte,
+// Bogen r 40 über 135°, schräger Auslauf 102. Strichstärke 51 ergibt exakt die Form aus zeichen.svg.
+const ANLAUF = 3300, SPUR = 1500;
+const D = `M300 ${50 - ANLAUF} L300 200 A40 40 0 0 0 368.284 228.284 L440.4 156.16`;
+const LM = 150 + 40 * 3 * Math.PI / 4 + 102;   // sichtbare Armlänge im Endstand
+const L = ANLAUF + LM;                          // Gesamtlänge des Pfads
+const MITTE_X = 1211.5;                         // Versatz: Zeichen steht zuerst in der Bildmitte
+
+const arme = gsap.utils.toArray("#zeichen .arm");
+arme.forEach((p, i) => { p.setAttribute("d", D); p.setAttribute("transform", `rotate(${i * 90} 300 300)`); });
+const buchstaben = gsap.utils.toArray("#wort .bs");
+
+// ---------- Eases ----------
+CustomEase.create("nuno-ankunft", "0.42,0,0.1,1");      // sichtbar von außen hereinfahren, lang und weich abbremsen
+CustomEase.create("nuno-gleiten", "0.7,0,0.2,1");      // ruhiges Anfahren, sauberes Einparken
+const ankunft = gsap.parseEase("nuno-ankunft");
+
+// Ein Arm = sichtbarer Abschnitt [schwanz, kopf] entlang des Pfads (DrawSVG).
+// Der Kopf bremst ab, der Schwanz holt die Spur auf: im Flug ein langer Strich, am Ziel genau die Armform.
+function armBei(p, s) {
+  const kopf = L * s;
+  const schwanz = Math.max(0, kopf - LM - SPUR * Math.pow(1 - s, 1.5));
+  gsap.set(p, { drawSVG: `${schwanz} ${kopf}` });
+}
+
+// ---------- Timeline ----------
+// Arme vor dem Flug unsichtbar (V1 zeigte hier kurz die vollen, langen Pfade)
+const armeAus = () => arme.forEach(p => armBei(p, 0));
+armeAus();
+
+const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
+
+// Vier Arme, im Uhrzeigersinn leicht versetzt
+tl.addLabel("flug", 0);
+arme.forEach((p, i) => {
+  const z = { s: 0 };
+  tl.to(z, { s: 1, duration: 1.3, ease: "nuno-ankunft", onUpdate: () => armBei(p, z.s) }, `flug+=${i * 0.07}`);
+});
+// Drehung/Skalierung über Proxy-Werte mit fester Drehmitte (stabiler als svgOrigin bei sehr langen, unsichtbaren Pfadteilen)
+const zeichenEl = document.getElementById("zeichen"), logoEl = document.getElementById("logo");
+const Z = { r: 0, s: 1 }, LG = { s: 1 };
+const setzeZeichen = () => zeichenEl.setAttribute("transform", `rotate(${Z.r} 300 300) translate(300 300) scale(${Z.s}) translate(-300 -300)`);
+const setzeLogo = () => logoEl.setAttribute("transform", `translate(1511.5 300) scale(${LG.s}) translate(-1511.5 -300)`);
+tl
+  // gerade Stränge aus vier Richtungen, keine Drehung (V2)
+  .call(setzeZeichen, null, 0)
+  // Einrasten: kurzer Druck, wenn sich die Arme treffen
+  .addLabel("treffen", 1.30)
+  .to(Z, { s: 0.955, duration: 0.14, ease: "power2.in", onUpdate: setzeZeichen }, "treffen-=0.08")
+  .to(Z, { s: 1, duration: 0.7, ease: "back.out(2.2)", onUpdate: setzeZeichen }, ">")
+
+  // Zeichen gleitet nach links, der Schriftzug kommt mit
+  .addLabel("verschub", 1.55)
+  .fromTo("#verschub", { x: MITTE_X }, { x: 0, duration: 1.15, ease: "nuno-gleiten" }, "verschub")
+
+  // Buchstabe für Buchstabe aus der Maske (wie SplitText chars + mask)
+  .addLabel("schrift", 1.85)
+  .fromTo(buchstaben, { y: 400 }, { y: 0, duration: 0.95, ease: "expo.out", stagger: 0.055 }, "schrift")
+  .fromTo(buchstaben, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.out", stagger: 0.055 }, "schrift")
+
+  // Atemzug im Endstand
+  .addLabel("atem", 3.25)
+  .to(LG, { s: 1.018, duration: 0.65, ease: "sine.inOut", onUpdate: setzeLogo }, "atem")
+  .to(LG, { s: 1, duration: 0.85, ease: "sine.inOut", onUpdate: setzeLogo }, ">")
+  .addLabel("ende");
+
+// Startzustand sofort zeigen
+tl.progress(0).progress(0.0001).progress(0);
+
+// ---------- Abspielen, Endstand, reduzierte Bewegung ----------
+const zeitEl = document.getElementById("zeit");
+tl.eventCallback("onUpdate", () => { zeitEl.textContent = tl.time().toFixed(2).replace(".", ",") + " s"; });
+
+let reduziert = false;
+const mm = gsap.matchMedia();
+mm.add({ reduce: "(prefers-reduced-motion: reduce)", normal: "(prefers-reduced-motion: no-preference)" }, ctx => {
+  reduziert = ctx.conditions.reduce;
+  if (!EXPORT) start();
+});
+
+function start() {
+  if (STILL) { tl.progress(1).pause(); return; }
+  if (reduziert) {                      // kein Flug, nur ein ruhiges Einblenden des Endstands
+    tl.progress(1).pause();
+    gsap.fromTo("#logo", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.6, ease: "power1.out" });
+    return;
+  }
+  armeAus(); tl.restart();
+}
+
+// Für die Bild-für-Bild-Aufnahme: Zeit exakt setzen (Callbacks laufen mit)
+window.seek = t => { gsap.ticker.lagSmoothing(0); tl.pause(); if (t === 0) armeAus(); tl.time(t, false); return tl.time(); };
+window.dauer = () => tl.duration();
+if (EXPORT) { Q.has("t") ? window.seek(+Q.get("t")) : (STILL ? tl.progress(1).pause() : tl.restart()); }
+
+// ---------- Steuerung ----------
+document.getElementById("nochmal").onclick = start;
+document.getElementById("langsam").onclick = e => {
+  const an = e.currentTarget.getAttribute("aria-pressed") !== "true";
+  e.currentTarget.setAttribute("aria-pressed", an);
+  tl.timeScale(an ? 0.35 : 1); start();
+};
+document.querySelectorAll("[data-thema]").forEach(b => b.onclick = () => setzeThema(b.dataset.thema));
+document.addEventListener("keydown", e => { if (e.key === "r" || e.key === " ") { e.preventDefault(); start(); } });
+
+function setzeThema(t) {
+  document.documentElement.dataset.thema = t;
+  document.querySelectorAll("[data-thema]").forEach(x => x.setAttribute("aria-pressed", x.dataset.thema === t));
+}
+</script>
+</body>
+</html>

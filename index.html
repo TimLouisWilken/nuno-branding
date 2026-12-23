@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nuno Labs · Branding</title>
+<link rel="icon" href="assets/zeichen.svg">
+<style>
+@font-face{font-family:Inter;src:url(assets/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/Inter-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff;color:#141312;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.rahmen{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.kopf{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.kopf .rahmen{display:flex;align-items:center;gap:24px;height:64px}
+.marke{display:flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;margin-right:auto}
+.marke img{width:24px;height:24px}
+.kopf nav{display:flex;gap:6px}
+.kopf nav a{text-decoration:none;font-size:15px;padding:8px 14px;border-radius:999px}
+.kopf nav a:hover{background:#f2f1ee}
+.start{padding:clamp(48px,8vw,112px) 0 clamp(24px,4vw,48px)}
+h1{font-size:clamp(36px,5.4vw,64px);font-weight:600;letter-spacing:-.03em;line-height:1.04}
+.vor{margin-top:16px;font-size:18px;line-height:1.5;color:#5d5952;max-width:36em}
+section{padding:clamp(40px,6vw,80px) 0;scroll-margin-top:64px}
+h2{font-size:clamp(26px,3.2vw,40px);font-weight:600;letter-spacing:-.025em;line-height:1.1}
+.unter{margin-top:10px;font-size:16px;line-height:1.5;color:#5d5952;max-width:38em}
+.liste{margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:repeat(3,1fr);gap:44px 24px}
+.karte{display:block;text-decoration:none}
+.karte.breit{grid-column:1/-1}
+.bild{display:block;border-radius:20px;overflow:hidden;background:#f2f1ee;aspect-ratio:16/10;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.breit .bild{aspect-ratio:16/7}
+.bild img,.bild video{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.karte:hover .bild{transform:translateY(-4px)}
+h3{margin-top:16px;font-size:20px;font-weight:600;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.breit h3{font-size:24px}
+.plakette{font-size:13px;font-weight:400;letter-spacing:0;padding:4px 12px;border-radius:999px;background:#F43E0A;color:#141312}
+.karte p{margin-top:6px;font-size:15px;line-height:1.5;color:#5d5952;max-width:34em}
+.zwei{margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:center}
+.zwei .bild{aspect-ratio:auto}
+.zwei .bild img{height:auto}
+.film{border-radius:20px;overflow:hidden;background:#08080A;aspect-ratio:16/9}
+.knoepfe{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.knopf{display:inline-block;text-decoration:none;font-size:15px;font-weight:600;padding:12px 22px;border-radius:999px;background:#141312;color:#fff}
+.knopf:hover{background:#F43E0A;color:#141312}
+.knopf.hell{background:#f2f1ee;color:#141312}
+.knopf.hell:hover{background:#e6e4df}
+.fuss{padding:32px 0 72px;font-size:14px;line-height:1.5;color:#77726a}
+.fuss p{max-width:46em}
+@media(max-width:980px){.liste{grid-template-columns:repeat(2,1fr)}.zwei{grid-template-columns:1fr}}
+@media(max-width:640px){.liste{grid-template-columns:1fr}.breit .bild{aspect-ratio:16/10}.kopf nav a{padding:8px 10px;font-size:14px}.marke span{display:none}}
+@media(prefers-reduced-motion:reduce){.bild{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="kopf"><div class="rahmen">
+<a class="marke" href="./"><img src="assets/zeichen.svg" alt=""><span>Nuno Labs · Branding</span></a>
+<nav><a href="#website">Website</a><a href="#markenbuch">Markenbuch</a><a href="#animation">Animation</a></nav>
+</div></header>
+
+<main class="rahmen">
+<div class="start">
+<h1>Branding</h1>
+<p class="vor">Alle Arbeitsstände an einem Ort: die Website-Entwürfe, das Markenbuch und die Logo-Animation.</p>
+</div>
+
+<section id="website">
+<h2>Website-Entwürfe</h2>
+<p class="unter">Die aktuelle Hauptseite und sechs Entwürfe mit demselben Inhalt in anderer Gestaltung.</p>
+<div class="liste">
+
+<a class="karte breit" href="https://timlouiswilken.github.io/nuno-labs-website/">
+<span class="bild"><img src="assets/vorschau-haupt.jpg" alt="Vorschau der Hauptseite"></span>
+<h3>Prognosewelle <span class="plakette">Hauptseite</span></h3>
+<p>Die aktuelle Fassung der Hauptlinie. Im Kopf steht die Prognose als Lichtkurve aus glühenden Lamellen.</p>
+</a>
+
+<a class="karte" href="entwuerfe/liquid-glass/index.html">
+<span class="bild"><img src="assets/vorschau-liquid.jpg" alt="Vorschau Liquid Glass" loading="lazy"></span>
+<h3>Liquid Glass <span class="plakette">Neu</span></h3>
+<p>Durchgehend dunkel. Die Lichtkurven liegen hinter Glasflächen, die Navigation schwebt als Glas darüber.</p>
+</a>
+
+<a class="karte" href="entwuerfe/gruppe/index.html">
+<span class="bild"><img src="assets/vorschau-gruppe.jpg" alt="Vorschau Lichtkurve überall" loading="lazy"></span>
+<h3>Lichtkurve überall</h3>
+<p>Die Lichtkurve der Hauptseite als Leitbild auf jeder Seite: Kopf, Datenbild, Karte und Schluss.</p>
+</a>
+
+<a class="karte" href="entwuerfe/c/index.html">
+<span class="bild"><img src="assets/vorschau-c.jpg" alt="Vorschau Filmisch" loading="lazy"></span>
+<h3>Filmisch</h3>
+<p>Der Sensor Hub im Kopf, ein Film, der beim Scrollen läuft, und die Lösungen als Bildkarten.</p>
+</a>
+
+<a class="karte" href="entwuerfe/a/index.html">
+<span class="bild"><img src="assets/vorschau-a.jpg" alt="Vorschau Helles Licht" loading="lazy"></span>
+<h3>Helles Licht</h3>
+<p>Helle Seite mit oranger Sonne und Strahlenzeichen im Kopf.</p>
+</a>
+
+<a class="karte" href="entwuerfe/b/index.html">
+<span class="bild"><img src="assets/vorschau-b.jpg" alt="Vorschau Licht aus dem Dunkel" loading="lazy"></span>
+<h3>Licht aus dem Dunkel</h3>
+<p>Dunkle Bühnen mit einer Sonne, die der Maus folgt, im Wechsel mit weißen Abschnitten.</p>
+</a>
+
+<a class="karte" href="entwuerfe/leitlinien/index.html">
+<span class="bild"><img src="assets/vorschau-p1.jpg" alt="Vorschau Leitlinien" loading="lazy"></span>
+<h3>Leitlinien</h3>
+<p>Die Hauptseite nach festen Regeln für Schrift und Abstände neu gesetzt.</p>
+</a>
+
+</div>
+</section>
+
+<section id="markenbuch">
+<h2>Markenbuch</h2>
+<p class="unter">Brand Identity „Welle“: Logo, Farben, Schrift, Bildwelt, Vorlagen und Merch auf 26 Seiten.</p>
+<div class="zwei">
+<a class="bild" href="markenbuch/Nuno_Brand_Identity_Welle_Markenbuch.pdf"><img src="assets/markenbuch-uebersicht.jpg" alt="Übersicht der Seiten des Markenbuchs" loading="lazy"></a>
+<div>
+<p class="unter">Das Markenbuch ist ein Entwurf. Die Rechte am Zeichen und die Fotolizenzen sind noch nicht geklärt, deshalb bitte nur intern verwenden.</p>
+<div class="knoepfe"><a class="knopf" href="markenbuch/Nuno_Brand_Identity_Welle_Markenbuch.pdf">Markenbuch öffnen (PDF, 16 MB)</a></div>
+</div>
+</div>
+</section>
+
+<section id="animation">
+<h2>Logo-Animation</h2>
+<p class="unter">Die gewählte Fassung „Mit Schriftzug“: Die vier Arme kommen von den Rändern, rasten ein, dann steigt der Schriftzug auf.</p>
+<div class="zwei">
+<div class="film"><video src="animation/Videos/Nuno_Logo_Animation_GSAP_V2_dunkel_16x9.mp4" poster="assets/vorschau-animation.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:100%"></video></div>
+<div>
+<p class="unter">Im Browser lässt sich die Animation neu abspielen, verlangsamen und zwischen hell und dunkel umschalten.</p>
+<div class="knoepfe">
+<a class="knopf" href="animation/index.html">Im Browser abspielen</a>
+<a class="knopf hell" href="animation/Videos/Nuno_Logo_Animation_GSAP_V2_hell_16x9.mp4">Video hell</a>
+<a class="knopf hell" href="animation/Videos/Nuno_Logo_Animation_GSAP_V2_dunkel_16x9.mp4">Video dunkel</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="fuss"><p>Arbeitsstände von Nuno Labs, nicht für Suchmaschinen freigegeben. In den Entwürfen fehlen teils noch Impressum, Datenschutz und Stellenseiten.</p></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Batteriespeicher Co-Location · Nuno Labs</title>
+<meta name="description" content="Speicher und Solarpark teilen sich einen Netzanschluss. Nuno Labs sagt, wie viel davon die Sonne in den nächsten zwei Stunden belegt.">
+<link rel="icon" href="assets/zeichen.svg" type="image/svg+xml">
+<link rel="preload" href="assets/schrift/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/stil.css">
+<script>document.documentElement.classList.add('js');if(/[?&]still/.test(location.search))document.documentElement.classList.add('still');</script>
+</head>
+<body>
+<nav class="nav" aria-label="Hauptnavigation">
+  <a class="marke" href="index.html"><img src="assets/zeichen.svg" alt="" width="26" height="26"><span>Nuno Labs</span></a>
+  <ul class="nav-links">
+    <li><button class="nav-wen hier" type="button" aria-expanded="false" aria-controls="nav-feld">Für wen</button>
+      <ul class="nav-feld" id="nav-feld" hidden><li><a href="direktvermarkter.html">Direkt­vermarkter</a></li><li><a href="anlagenbetreiber.html">Anlagen­betreiber</a></li><li><a href="netzbetreiber.html">Netzbetreiber</a></li><li><a href="batteriespeicher.html" aria-current="page">Batterie­speicher Co‑Location</a></li><li><a href="batteriespeicher-fca.html">Batterie­speicher FCA</a></li></ul></li>
+    <li><a href="technik.html">Technik</a></li>
+    <li><a href="karriere.html">Join us</a></li>
+  </ul>
+  <a class="knopf k-kontakt" href="kontakt.html">Kontakt</a>
+  <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="menue" aria-label="Menü öffnen"><span></span><span></span></button>
+</nav>
+<div class="menue" id="menue"><ul><li><a href="direktvermarkter.html">Direkt­vermarkter</a></li><li><a href="anlagenbetreiber.html">Anlagen­betreiber</a></li><li><a href="netzbetreiber.html">Netzbetreiber</a></li><li><a href="batteriespeicher.html" aria-current="page">Batterie­speicher Co‑Location</a></li><li><a href="batteriespeicher-fca.html">Batterie­speicher FCA</a></li><li><a href="technik.html">Technik</a></li><li><a href="karriere.html">Join us</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
+<main>
+<header class="kopf kopf-unter" data-motiv="f" data-thema="weiss">
+  <canvas class="kopf-welle" aria-hidden="true"></canvas>
+  <div class="innen kopf-text">
+    <h1><span class="z" style="--i:0"><span>Co‑Location braucht</span></span> <span class="z" style="--i:1"><span>einen Blick nach oben.</span></span></h1>
+    <p class="vorspann nach" style="--i:0">Speicher und Solarpark teilen sich einen Netzanschluss. Nuno Labs sagt, wie viel davon die Sonne in den nächsten zwei Stunden belegt.</p>
+    <div class="knoepfe nach" style="--i:1"><a class="knopf k-kontakt" href="kontakt.html">Kontakt</a><a class="knopf k-zweit" href="technik.html">So funktioniert es</a><a class="textlink" href="batteriespeicher-fca.html">Batterie­speicher FCA</a></div>
+  </div>
+</header>
+<section class="ab hell">
+  <div class="innen raster mitte">
+    <div class="s6 stapel"><h2 class="rv">Ihr Speicher teilt sich den Anschluss mit einer Anlage, die er nicht kennt.</h2><p class="rv" style="--d:1">Am gemeinsamen Netzanschluss zählt jedes Kilowatt Anschluss­leistung. Wer die PV-Leistung der nächsten zwei Stunden nicht kennt, hält Reserve vor, die der Speicher nicht vermarkten kann.</p><p class="rv" style="--d:2">Mit einer Kurzfrist­prognose vom Standort plant der Optimierer mit dem, was die Sonne tatsächlich liefern wird.</p></div>
+    <figure class="foto q32 s6 rv"><img src="assets/bilder/park-unter-wolken.jpg" alt="Solarpark unter Wolkenhimmel" width="1600" height="1067" loading="lazy"></figure>
+  </div>
+</section>
+<section class="ab hell">
+  <div class="innen raster">
+    <h2 class="s4 rv">Was wir liefern.</h2>
+    <ul class="s8 liste"><li class="rv" style="--d:0"><h3>PV-Leistung mit Vorlauf</h3><p>Die erwartete Einspeisung am gemeinsamen Anschluss, in 15-Minuten-Auflösung.</p></li><li class="rv" style="--d:1"><h3>Weniger Reserve</h3><p>Was die Sonne nicht belegt, kann der Speicher nutzen.</p></li><li class="rv" style="--d:2"><h3>Ein Signal für Ihren Optimierer</h3><p>Die Prognose kommt per API und wird ein weiterer Eingang in Ihre Fahrplanung.</p></li></ul>
+  </div>
+</section>
+<section class="ab hell">
+  <div class="innen">
+    <h2 class="rv">Wo die Kurve fällt, wird der Anschluss frei.</h2>
+    <figure class="schaubild rv" data-gap>
+      <canvas role="img" aria-label="Schaubild: Leistung eines Solarparks am 6. Mai 2026 je Viertelstunde, in Prozent der Anlagenleistung. Drei Reihen: die gemessene Leistung, eine herkömmliche Prognose und die Prognose von Nuno. Die herkömmliche Prognose verläuft als glatter Bogen, die Prognose von Nuno folgt den Einbrüchen der Messung."></canvas>
+      <ul class="reihen">
+        <li data-reihe="mess"><i class="probe"></i>Gemessen</li>
+        <li data-reihe="konv"><i class="probe strich"></i>Herkömmliche Prognose</li>
+        <li data-reihe="nuno"><canvas class="probe" data-probe="nuno" aria-hidden="true"></canvas>Nuno</li>
+      </ul>
+      <figcaption class="klein">Echter Tag eines Solarparks, 6. Mai 2026 · Leistung je Viertel­stunde in % der Anlagen­leistung</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="ab hell">
+  <div class="innen">
+    <h2 class="rv">Vom ersten Gespräch zur ersten Prognose.</h2>
+    <canvas class="schiene rv" data-schiene role="img" aria-label="Zeitschiene: links weiches, breites Licht, rechts eine scharfe Linie. Von ungewiss zu gemessen."></canvas>
+    <ol class="schritte"><li class="rv" style="--d:0"><h3>Standort wählen</h3><p>Wir sehen uns gemeinsam an, an welchem Park eine Kurzfrist­prognose am meisten bringt.</p></li><li class="rv" style="--d:1"><h3>Sensor Hub aufstellen</h3><p>Der Hub kommt an den Park. Die Anlage selbst bleibt unverändert.</p></li><li class="rv" style="--d:2"><h3>Gegen heute messen</h3><p>Sie vergleichen unsere Prognose mit der, die Sie heute nutzen. Die Zahlen entscheiden.</p></li></ol>
+  </div>
+</section>
+<section class="ab hell">
+  <div class="innen raster">
+    <h2 class="s4 steht rv">Dieselbe Prognose, andere Aufgabe.</h2>
+    <div class="s8 zeilen"><a class="zeile rv" style="--d:0" href="direktvermarkter.html"><canvas data-klein="b" aria-hidden="true"></canvas><div><h3>Direkt­vermarkter</h3><p>Handeln Sie die Rampe, statt sie als Ausgleichs­energie zu bezahlen.</p></div></a><a class="zeile rv" style="--d:1" href="anlagenbetreiber.html"><canvas data-klein="e" aria-hidden="true"></canvas><div><h3>Anlagen­betreiber</h3><p>Derselbe Park, besser prognostiziert, besser vermarktet.</p></div></a><a class="zeile rv" style="--d:2" href="netzbetreiber.html"><canvas data-klein="g" aria-hidden="true"></canvas><div><h3>Netzbetreiber</h3><p>Die Einspeisung der nächsten zwei Stunden, Park für Park.</p></div></a><a class="zeile rv" style="--d:3" href="batteriespeicher-fca.html"><canvas data-klein="k" aria-hidden="true"></canvas><div><h3>Batterie­speicher FCA</h3><p>Das Leistungsband hängt an der Einstrahlung. Wir sagen sie voraus.</p></div></a></div>
+  </div>
+</section>
+<section class="schluss nacht">
+  <canvas data-schluss aria-hidden="true"></canvas>
+  <div class="innen">
+    <h2 class="rv">Sehen Sie die Prognose an einem Ihrer eigenen Parks.</h2>
+    <div class="rv" style="--d:1"><a class="knopf k-kontakt" href="kontakt.html">Kontakt</a></div>
+  </div>
+</section>
+</main>
+<footer class="fuss nacht">
+  <div class="innen">
+    <a class="marke" href="index.html"><img src="assets/zeichen.svg" alt="" width="26" height="26"><span>Nuno Labs</span></a>
+    <ul><li><a href="direktvermarkter.html">Direkt­vermarkter</a></li><li><a href="anlagenbetreiber.html">Anlagen­betreiber</a></li><li><a href="netzbetreiber.html">Netzbetreiber</a></li><li><a href="batteriespeicher.html">Batterie­speicher Co‑Location</a></li><li><a href="batteriespeicher-fca.html">Batterie­speicher FCA</a></li></ul>
+    <ul><li><a href="technik.html">Technik</a></li><li><a href="karriere.html">Join us</a></li><li><a href="kontakt.html">Kontakt</a></li></ul>
+    <ul><li><a href="mailto:hello@nuno-labs.de">hello@nuno-labs.de</a></li></ul>
+  </div>
+</footer>
+<script src="assets/daten.js"></script>
+<script src="assets/licht.js"></script>
+<script src="assets/seite.js"></script>
+</body>
+</html>
